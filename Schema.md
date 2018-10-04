@@ -8,7 +8,7 @@ Schema goes here
 | `last_name`       | string    | not null, indexed         |
 | `email`           | string    | not null, indexed, unique |
 | `mobile_number`   | string    | not null, indexed, unique |
-| `birthdate`       | date      | not null                  |
+| `birth_date`      | date      | not null                  |
 | `gender`          | string    | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
