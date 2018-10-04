@@ -53,3 +53,14 @@ Schema goes here
 * index on `author_id`
 * index on `post_id`
 * index on `parent_id`
+
+## `likes`
+| Column Name       | Data Type | Details                          | 
+| :---------------- | :-------: | :------------------------------- |
+| `id`              | integer   | not null, primary key            |
+| `user_id`         | integer   | not null, foreign key, indexed   |
+| `type`            | string    | not null, indexed                |
+| `type_id`         | integer   | not null, indexed                |
+| `created_at`      | datetime  | not null                         |
+| `updated_at`      | datetime  | not null                         |
+* index on `user_id, type, type_id, unique: true`
