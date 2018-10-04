@@ -7,14 +7,16 @@ Schema goes here
 | `first_name`      | string    | not null, indexed         |
 | `last_name`       | string    | not null, indexed         |
 | `email`           | string    | not null, indexed, unique |
-| `gender`          | string    | not null                  |
+| `mobile_number`   | string    | not null, indexed, unique |
 | `birthdate`       | date      | not null                  |
+| `gender`          | string    | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `first_name`, `last_name`
 * index on `email, unique: true`
+* index on `mobile_number`, unique: true
 * index of `session_token, unique: true`
 
 ## `user_relationships`
