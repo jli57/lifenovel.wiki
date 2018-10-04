@@ -1,4 +1,4 @@
-Schema goes here
+# Essential Tables
 
 ## `users`
 | Column Name       | Data Type | Details                   | 
@@ -55,6 +55,8 @@ Schema goes here
 * index on `author_id`
 * index on `post_id`
 * index on `parent_id`
+
+# Bonus Tables
 
 ## `likes`
 | Column Name       | Data Type | Details                          | 
