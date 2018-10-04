@@ -27,3 +27,25 @@ Schema goes here
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
 * index on `user_id`, `friend_id`, unique: true 
+
+## `posts`
+| Column Name       | Data Type | Details                          | 
+| :---------------- | :-------: | :------------------------------- |
+| `id`              | integer   | not null, primary key            |
+| `author_id`       | integer   | not null, foreign key, indexed   |
+| `body`            | text      | not null                         |
+| `created_at`      | datetime  | not null                         |
+| `updated_at`      | datetime  | not null                         |
+* index on `author_id`
+
+## `comments`
+| Column Name       | Data Type | Details                          | 
+| :---------------- | :-------: | :------------------------------- |
+| `id`              | integer   | not null, primary key            |
+| `author_id`       | integer   | not null, foreign key, indexed   |
+| `body`            | text      | not null                         |
+| `parent_id`       | integer   | foreign key, indexed             |
+| `created_at`      | datetime  | not null                         |
+| `updated_at`      | datetime  | not null                         |
+* index on `author_id`
+* index on `parent_id`
