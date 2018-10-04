@@ -28,7 +28,7 @@ Schema goes here
 | `updated_at`      | datetime  | not null                         |
 * index on `user1_id`, `user2_id`, unique: true 
 * index on `type`
-`type` column should accept values: `['pending', 'friends']
+* `type` column should accept values: `['pending', 'friends']
 
 ## `posts`
 | Column Name       | Data Type | Details                          | 
