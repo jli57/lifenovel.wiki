@@ -17,16 +17,18 @@ Schema goes here
 * index on `email, unique: true`
 * index of `session_token, unique: true`
 
-## `friends`
+## `user_relationships`
 | Column Name       | Data Type | Details                          | 
 | :---------------- | :-------: | :------------------------------- |
 | `id`              | integer   | not null, primary key            |
-| `user_id`         | integer   | not null, foreign key, indexed   |
-| `friend_id`       | integer   | not null, foreign key, indexed   |
-| `accepted`        | boolean   | not null                         |
+| `user1_id`        | integer   | not null, foreign key, indexed   |
+| `user2_id`        | integer   | not null, foreign key, indexed   |
+| `type`            | string    | not null, indexed                |
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
-* index on `user_id`, `friend_id`, unique: true 
+* index on `user1_id`, `user2_id`, unique: true 
+* index on `type`
+`type` column should accept values: `['pending', 'friends']
 
 ## `posts`
 | Column Name       | Data Type | Details                          | 
