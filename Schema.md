@@ -2,7 +2,7 @@ Schema goes here
 
 ## `users`
 | Column Name       | Data Type | Details                   | 
-| ----------------- | --------- | ------------------------- |
+| ----------------- | :-------: | ------------------------- |
 | `id`              | integer   | not null, primary key     |
 | `first_name`      | string    | not null, indexed         |
 | `last_name`       | string    | not null, indexed         |
