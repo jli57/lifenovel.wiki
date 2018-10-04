@@ -2,7 +2,7 @@ Schema goes here
 
 ## `users`
 | Column Name       | Data Type | Details                   | 
-| ----------------- | :-------: | ------------------------- |
+| :---------------- | :-------: | :------------------------ |
 | `id`              | integer   | not null, primary key     |
 | `first_name`      | string    | not null, indexed         |
 | `last_name`       | string    | not null, indexed         |
@@ -19,7 +19,7 @@ Schema goes here
 
 ## `friends`
 | Column Name       | Data Type | Details                          | 
-| ----------------- | :-------: | -------------------------------- |
+| :---------------- | :-------: | :------------------------------- |
 | `id`              | integer   | not null, primary key            |
 | `user_id`         | integer   | not null, foreign key, indexed   |
 | `friend_id`       | integer   | not null, foreign key, indexed   |
