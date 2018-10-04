@@ -43,9 +43,11 @@ Schema goes here
 | :---------------- | :-------: | :------------------------------- |
 | `id`              | integer   | not null, primary key            |
 | `author_id`       | integer   | not null, foreign key, indexed   |
+| `post_id`         | integer   | not null, foreign key, indexed   |
 | `body`            | text      | not null                         |
 | `parent_id`       | integer   | foreign key, indexed             |
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
 * index on `author_id`
+* index on `post_id`
 * index on `parent_id`
