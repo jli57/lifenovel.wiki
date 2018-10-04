@@ -18,3 +18,12 @@ Schema goes here
 * index of `session_token, unique: true`
 
 ## `friends`
+| Column Name       | Data Type | Details                          | 
+| ----------------- | :-------: | -------------------------------- |
+| `id`              | integer   | not null, primary key            |
+| `user_id`         | integer   | not null, foreign key, indexed   |
+| `friend_id`       | integer   | not null, foreign key, indexed   |
+| `accepted`        | boolean   | not null                         |
+| `created_at`      | datetime  | not null                         |
+| `updated_at`      | datetime  | not null                         |
+* index on `user_id`, `friend_id`, unique: true 
