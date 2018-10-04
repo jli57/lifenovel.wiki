@@ -7,7 +7,7 @@ Schema goes here
 | `first_name`      | string    | not null, indexed         |
 | `last_name`       | string    | not null, indexed         |
 | `email`           | string    | not null, indexed, unique |
-| `gender           | string    | not null                  |
+| `gender`          | string    | not null                  |
 | `birthdate`       | date      | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
