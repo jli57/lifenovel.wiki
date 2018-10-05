@@ -6,8 +6,8 @@
 | `id`              | integer   | not null, primary key     |
 | `first_name`      | string    | not null, indexed         |
 | `last_name`       | string    | not null, indexed         |
-| `email`           | string    | not null, indexed, unique |
-| `mobile_number`   | string    | not null, indexed, unique |
+| `email`           | string    | indexed, unique           |
+| `mobile_number`   | string    | indexed, unique           |
 | `birth_date`      | date      | not null                  |
 | `gender`          | string    | not null                  |
 | `password_digest` | string    | not null                  |
