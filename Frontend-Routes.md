@@ -34,4 +34,5 @@ The following routes, defined in `App`, will render components:
 ### bonus 
 
 * `/users/:userId/photos`
-  * `AlbumsComponent`
+  * `PhotosIndex`
+  * `AlbumsForm`
