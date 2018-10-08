@@ -22,8 +22,7 @@ The following routes, defined in `App`, will render components:
       * `CommentForm`
 * `/users/:userId`
   * `Profile`
-  * `FriendComponent
-    * `FriendIndex`
+  * `FriendIndex`
   * `PostComponent`
     * `PostForm`
     * `PostIndex`
