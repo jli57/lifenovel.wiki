@@ -14,21 +14,20 @@ The following routes, defined in `App`, will render components:
 * `/signup`
   * `SignupForm`
 * `/feed`
+  * `PostForm`
   * `PostIndex`
     * `PostIndexItem`
+      * `CommentIndex`
+        * `CommentIndexItem`
+      * `CommentForm`
 * `/users/:userId`
   * `Profile`
+  * `PostForm`
   * `PostIndex`
     * `PostIndexItem`
-* `/posts/new`
-  * `PostForm`
-* `/posts/:postId/edit`
-  * `PostForm`
-* `/posts/:postId/comments/new`
-  * `CommentForm`
-* `/posts/:postId/comments/:commentId/edit`
-  * `CommentForm`
-
+      * `CommentIndex`
+        * `CommentIndexItem`
+      * `CommentForm`
 ### bonus 
 
 * `/albums/:albumId`
