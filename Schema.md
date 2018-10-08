@@ -31,6 +31,8 @@
 * index on `user1_id, user2_id, unique: true` 
 * index on `type`
 * `type` column should accept values: `['pending user1', 'pending user2', 'friends', 'removed user1', 'removed user2']`
+* Foreign Keys 
+  * `user1_id` and `user2_id` refers to `users(id)`
 
 ## `posts`
 | Column Name       | Data Type | Details                          | 
@@ -41,6 +43,8 @@
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
 * index on `author_id`
+* Foreign Keys
+  * `author_id` refers to `users(id)`
 
 ## `comments`
 | Column Name       | Data Type | Details                          | 
@@ -55,6 +59,9 @@
 * index on `author_id`
 * index on `post_id`
 * index on `parent_id`
+* Foreign Keys
+  * `author_id` refers to `users(id)`
+  * `post_id` refers to `posts(id)`
 
 # Bonus Tables
 
@@ -68,6 +75,9 @@
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
 * index on `user_id, type, type_id, unique: true`
+* Foreign Keys
+  * `user_id` refers to `users(id)`
+  * `type_id` is a polymorphic association that refers to `posts(id) or comments(id)`
 
 ## `albums`
 | Column Name       | Data Type | Details                          | 
@@ -78,3 +88,5 @@
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
 * index on `user_id, name, unique: true`
+* Foreign Keys
+  * `owner_id` refers to `users(id)`
