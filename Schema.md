@@ -68,3 +68,13 @@
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
 * index on `user_id, type, type_id, unique: true`
+
+## `albums`
+| Column Name       | Data Type | Details                          | 
+| :---------------- | :-------: | :------------------------------- |
+| `id`              | integer   | not null, primary key            |
+| `name`            | string    | not null, indexed                |
+| `owner_id`        | integer   | not null, indexe                 |
+| `created_at`      | datetime  | not null                         |
+| `updated_at`      | datetime  | not null                         |
+* index on `user_id, name, unique: true`
