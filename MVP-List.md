@@ -13,6 +13,7 @@ Litenovel, a facebook clone, is a social media application that allows users to 
 * Logged in users can make posts 
 * Logged in users can comment on their own posts
 * Logged in users can comment on friend's posts 
+* CRUD feature: users will be able to create posts, read posts, update posts, and delete posts
 
 ## 4. Friending (10/15/2018, 1 day) 
 * Logged in users can send friend requests
