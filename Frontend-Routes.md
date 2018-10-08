@@ -22,15 +22,16 @@ The following routes, defined in `App`, will render components:
       * `CommentForm`
 * `/users/:userId`
   * `Profile`
-  * `FriendIndex`
-    * `FriendIndexItem`
-  * `PostForm`
-  * `PostIndex`
-    * `PostIndexItem`
-      * `CommentIndex`
-        * `CommentIndexItem`
-      * `CommentForm`
+  * `FriendComponent
+    * `FriendIndex`
+  * `PostComponent`
+    * `PostForm`
+    * `PostIndex`
+      * `PostIndexItem`
+        * `CommentIndex`
+          * `CommentIndexItem`
+        * `CommentForm`
 ### bonus 
 
-* `/albums/:albumId`
-  * `Album`
+* `/users/:userId/photos`
+  * `AlbumsComponent`
