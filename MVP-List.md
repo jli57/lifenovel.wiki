@@ -19,16 +19,20 @@ Litenovel, a facebook clone, is a social media application that allows users to 
 * Logged in users can approve or deny friend requests 
 * Logged in users can remove friends 
 
-## 5. Dashboard and Profile (10/18/2018, 3 days) 
+## 5. Dashboard and Profile (10/18/2018, 2 days) 
 * Users have a profile page 
 * Users have a news feed 
 * Users have a friends list 
 * Users have a wall page 
 
-## 6. Search Users (10/19/2018, 1 day) 
+## 6. Production README (10/20/2018, .5 day)
+
+### bonus features
+
+## 6. Search Users (1 day) 
 * Users can search for other users on the search bar
 
-## 7. Likes (10/20/2018, 1 day)
+## 7. Likes (1 day)
 * Users can like posts 
 * Users can unlike posts
 
