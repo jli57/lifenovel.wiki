@@ -29,10 +29,10 @@ Litenovel, a facebook clone, is a social media application that allows users to 
 
 ### bonus features
 
-## 6. Search Users (1 day) 
+## Search Users (1 day) 
 * Users can search for other users on the search bar
 
-## 7. Likes (1 day)
+## Likes (1 day)
 * Users can like posts 
 * Users can unlike posts
 
