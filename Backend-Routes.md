@@ -5,7 +5,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users`- returns user information
+* `GET /api/users`- returns user information, including user's posts 
 * `POST /api/users` - sign up
 
 ### `session`
@@ -13,7 +13,7 @@
 * `DELETE /api/session` - log out
 
 ### `posts`
-* `GET /api/posts` - returns relevant posts
+* `GET /api/posts` - returns relevant posts, include comments and likes of each post 
 * `POST /api/posts` - create a post
 * `PATCH /api/posts/:post_id` - update a post 
 * `DELETE /api/posts/:post_id` - delete a post 
