@@ -1,6 +1,6 @@
 # Frontend Routes 
 
-Our components are organized as follows: 
+The components are organized as follows: 
 * `Root`
   * `App`
     * `NavBar`
@@ -9,19 +9,22 @@ Our components are organized as follows:
 
 The following routes, defined in `App`, will render components: 
 * `/`
-  * `Splash`
 * `/login`
-  * `Sessionform`
+  * `LoginForm`
 * `/signup`
-  * `Sessionform`
+  * `SignupForm`
 * `/feed`
   * `PostIndex`
     * `PostIndexItem`
 * `/users/:userId`
   * `Profile`
-  * `WallIndex`
-    * `WallIndexItem`
+  * `PostIndex`
+    * `PostIndexItem`
 * `/posts/new`
   * `PostForm`
 * `/posts/:postId/edit`
   * `PostForm`
+* `/posts/:postId/comments/new`
+  * `CommentForm`
+* `/posts/:postId/comments/:commentId/edit`
+  * `CommentForm`
