@@ -28,3 +28,8 @@ The following routes, defined in `App`, will render components:
   * `CommentForm`
 * `/posts/:postId/comments/:commentId/edit`
   * `CommentForm`
+
+### bonus 
+
+* `/albums/:albumId`
+  * `Album`
