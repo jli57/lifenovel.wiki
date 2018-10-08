@@ -1,3 +1,39 @@
+# MVP List 
+
+Litenovel, a facebook clone, is a social media application that allows users to keep in touch with friends. 
+
+## 1. Hosting on Heroku (10/09/2018)
+
+## 2. New account creation, login, and guest/demo login (10/11/2018, 2 days) 
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (send friend requests) 
+
+## 3. Posts (10/13/2018, 2 days) 
+* Logged in users can make posts 
+* Logged in users can comment on their own posts
+* Logged in users can comment on friend's posts 
+
+## 4. Friending (10/15/2018, 2 days) 
+* Logged in users can send friend requests
+* Logged in users can approve or deny friend requests 
+* Logged in users can remove friends 
+
+## 5. Dashboard and Profile (10/18/2018, 3 days) 
+* Users have a profile page 
+* Users have a news feed 
+* Users have a friends list 
+* Users have a wall page 
+
+## 6. Search Users (10/19/2018, 1 day) 
+* Users can search for other users on the search bar
+
+## 7. Likes (10/20/2018, 1 day)
+* Users can like posts 
+* Users can unlike posts
+
+### MVP List 
+
 * Profiles
 * Friending
 * Comments/posting on each others’ walls
