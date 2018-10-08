@@ -15,8 +15,8 @@
 ### `posts`
 * `GET /api/posts` - returns relevant posts
 * `POST /api/posts` - create a post
-* `PATCH /api/posts/:postId` - update a post 
-* `DELETE /api/posts/:postId` - delete a post 
+* `PATCH /api/posts/:post_id` - update a post 
+* `DELETE /api/posts/:post_id` - delete a post 
 
 ### `comments`
 * `GET /api/posts/:post_id/comments` - returns comments 
