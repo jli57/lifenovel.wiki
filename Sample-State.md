@@ -77,7 +77,7 @@
     currentUserId: 1
   }, 
   errors: {
-    login: ["Incorrect username/password combination"], 
+    session: ["Incorrect username/password combination"], 
     commentForm: ["Comment can't be blank"]
   }
 }
