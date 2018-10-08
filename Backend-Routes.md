@@ -34,4 +34,8 @@
 * `POST /api/likes` - creates a like 
 * `DELETE /api/likes/:likeId` - deletes a like
 
+### `albums`
+* `GET /api/albums` - return albums
+* `POST /api/albums` - create album 
+* `DELETE /api/albums/:albumId` - delete album
  
