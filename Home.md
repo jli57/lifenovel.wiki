@@ -1,8 +1,8 @@
 Welcome to the lite-novel wiki!
 
-[litenovel live](#)
+[lifenovel live](#)
 
-# LiteNovel Design Documents
+# LifeNovel Design Documents
 * [MVP List](mvp-list)
 * [Schema](schema)
 * [Sample State](sample-state)
