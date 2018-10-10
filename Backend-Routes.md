@@ -20,8 +20,8 @@
 
 ### `comments`
 * `POST /api/posts/:post_id/comments` - create a comment
-* `PATCH /api/posts/:post_id/comments/:comment_id/edit` - update a comment
-* `DELETE /api/posts/:post_id/comments/:comment_id` - delete a comment
+* `PATCH /api/comments/:comment_id/edit` - update a comment
+* `DELETE /api/comments/:comment_id` - delete a comment
 
 ### `userRelationships`
 * `POST /api/userRelationships` - creates a user relationship 
