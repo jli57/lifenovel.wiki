@@ -40,11 +40,13 @@
 | `id`              | integer   | not null, primary key            |
 | `author_id`       | integer   | not null, foreign key, indexed   |
 | `body`            | text      | not null                         |
+| `page_id`         | integer   | not null, foreign key, indexed   |
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
 * index on `author_id`
 * Foreign Keys
   * `author_id` refers to `users(id)`
+  * `page_id` refers to `users(id)`, specifies which user it is being posted to
 
 ## `comments`
 | Column Name       | Data Type | Details                          | 
