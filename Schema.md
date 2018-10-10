@@ -53,7 +53,8 @@
 | :---------------- | :-------: | :------------------------------- |
 | `id`              | integer   | not null, primary key            |
 | `author_id`       | integer   | not null, foreign key, indexed   |
-| `post_id`         | integer   | not null, foreign key, indexed   |
+| `commentable_id`  | integer   | not null, foreign key, indexed, polymorphic |
+| `commentable_type`| string    | not null, foreign key, indexed, polymorphic |
 | `body`            | text      | not null                         |
 | `parent_id`       | integer   | foreign key, indexed             |
 | `created_at`      | datetime  | not null                         |
