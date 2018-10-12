@@ -1,6 +1,6 @@
 Welcome to the lite-novel wiki!
 
-[lifenovel live](#)
+[lifenovel live](https://lifenovel.herokuapp.com/)
 
 # LifeNovel Design Documents
 * [MVP List](mvp-list)
