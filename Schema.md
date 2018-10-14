@@ -25,11 +25,11 @@
 | `id`              | integer   | not null, primary key            |
 | `user1_id`        | integer   | not null, foreign key, indexed   |
 | `user2_id`        | integer   | not null, foreign key, indexed   |
-| `type`            | string    | not null, indexed                |
+| `rel_type`            | string    | not null, indexed                |
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
 * index on `user1_id, user2_id, unique: true` 
-* index on `type`
+* index on `rel_type`
 * `type` column should accept values: `['pending', 'accepted', 'removed']`
 * Foreign Keys 
   * `user1_id` and `user2_id` refers to `users(id)`
